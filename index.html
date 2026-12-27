@@ -1,0 +1,397 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0, maximum-scale=5.0, user-scalable=yes" />
+  <title>Resume — Anurak Chaophichit</title>
+  <meta
+    name="description"
+    content="IoT &amp; Full-Stack Developer | IT Support · High Vocational Certificate (Dip.) in Information Technology, Pongsawadi Technological College"
+  />
+
+  <!-- Open Graph / Social Preview Card (LINE, Facebook, Discord, Instagram) -->
+  <meta property="og:type" content="website" />
+  <meta property="og:url" content="https://nookgoodman-resume.gus16102550.workers.dev/" />
+  <meta property="og:title" content="Resume — Anurak Chaophichit" />
+  <meta
+    property="og:description"
+    content="IoT &amp; Full-Stack Developer | IT Support · High Vocational Certificate (Dip.) in Information Technology, Pongsawadi Technological College"
+  />
+  <meta property="og:image" content="https://nookgoodman-resume.gus16102550.workers.dev/og-image.png?v=3" />
+  <meta property="og:image:width" content="1200" />
+  <meta property="og:image:height" content="630" />
+
+  <!-- Twitter / X Card -->
+  <meta name="twitter:card" content="summary_large_image" />
+  <meta name="twitter:url" content="https://nookgoodman-resume.gus16102550.workers.dev/" />
+  <meta name="twitter:title" content="Resume — Anurak Chaophichit" />
+  <meta
+    name="twitter:description"
+    content="IoT &amp; Full-Stack Developer | IT Support · High Vocational Certificate (Dip.) in Information Technology, Pongsawadi Technological College"
+  />
+  <meta name="twitter:image" content="https://nookgoodman-resume.gus16102550.workers.dev/og-image.png?v=3" />
+
+  <!-- Favicon (eliminates /favicon.ico 404 in browser console) -->
+  <link
+    rel="icon"
+    type="image/svg+xml"
+    href="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 64 64'%3E%3Crect width='64' height='64' rx='10' fill='%230B2C6F'/%3E%3Crect x='4' y='4' width='56' height='56' rx='7' fill='none' stroke='%23FEDB96' stroke-width='2.5'/%3E%3Ctext x='32' y='42' text-anchor='middle' font-family='Times New Roman,serif' font-size='28' font-weight='700' fill='%23FFFFFF'%3EA%3C/text%3E%3C/svg%3E"
+  />
+
+  <!-- Fonts: Tinos (metric-identical to Times New Roman on Android/iOS/Mac/Linux) + Sarabun + Action Header fonts -->
+  <link rel="preconnect" href="https://fonts.googleapis.com" />
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+  <link
+    href="https://fonts.googleapis.com/css2?family=Tinos:wght@400;700&family=Sarabun:wght@400;500;600;700&family=Red+Hat+Text:wght@500;700&family=Instrument+Sans:wght@400;500;700&family=Noto+Sans+Thai:wght@400;500;700&display=swap"
+    rel="stylesheet"
+  />
+  <link
+    href="https://fonts.googleapis.com/css2?family=Material+Symbols+Outlined:wght,FILL@100..700,0..1&display=block"
+    rel="stylesheet"
+  />
+
+  <!-- Tailwind CSS CDN & Design Tokens -->
+  <script src="https://cdn.tailwindcss.com?plugins=forms,container-queries"></script>
+  <script id="tailwind-config">
+    globalThis.tailwind = globalThis.tailwind || {};
+    globalThis.tailwind.config = {
+      darkMode: 'class',
+      theme: {
+        extend: {
+          colors: {
+            'accent': '#0B2C6F',
+            'light-primary': '#000000',
+            'light-on-primary': '#FFFFFF',
+            'light-primary-container': '#14274E',
+            'light-on-primary-container': '#7D8FBC',
+            'light-secondary': '#000000',
+            'light-on-secondary': '#FFFFFF',
+            'light-secondary-container': '#FEDB96',
+            'light-on-secondary-container': '#785F26',
+            'light-surface': '#F8F9FF',
+            'light-surface-container-lowest': '#FFFFFF',
+            'light-surface-container-low': '#EFF4FF',
+            'light-surface-container': '#E5EEFF',
+            'light-on-surface': '#000000',
+            'light-on-surface-variant': '#000000',
+            'light-outline': '#64748B',
+            'light-outline-variant': '#CBD5E1',
+          },
+          borderRadius: {
+            'none': '0px',
+            'sm': '4px',
+            'DEFAULT': '6px',
+            'md': '8px',
+            'full': '9999px',
+          },
+          spacing: {
+            'gutter-xs': '4px',
+            'gutter-sm': '8px',
+            'gutter-md': '12px',
+            'gutter-lg': '20px',
+            'gutter-xl': '28px',
+            'page-margin': '32px',
+          },
+          fontFamily: {
+            'display': ['var(--font-resume)'],
+            'headline': ['var(--font-resume)'],
+            'title': ['var(--font-resume)'],
+            'body': ['var(--font-resume)'],
+            'label': ['var(--font-resume)'],
+            'header-headline': ['"Red Hat Text"', '"Noto Sans Thai"', 'sans-serif'],
+            'header-label': ['"Instrument Sans"', '"Noto Sans Thai"', 'sans-serif'],
+          },
+          fontSize: {
+            'display-lg': ['30px', { lineHeight: '34px', letterSpacing: '-0.3px', fontWeight: '700' }],
+            'display-lg-mobile': ['26px', { lineHeight: '30px', letterSpacing: '-0.25px', fontWeight: '700' }],
+            'headline-md': ['14.5px', { lineHeight: '20px', letterSpacing: '0.6px', fontWeight: '700' }],
+            'title-lg': ['14px', { lineHeight: '20px', letterSpacing: '0.75px', fontWeight: '700' }],
+            'title-md': ['13px', { lineHeight: '18px', letterSpacing: '0px', fontWeight: '700' }],
+            'body-md': ['12px', { lineHeight: '17px', letterSpacing: '0px', fontWeight: '400' }],
+            'label-md': ['12px', { lineHeight: '15px', letterSpacing: '0px', fontWeight: '500' }],
+            'label-sm': ['12px', { lineHeight: '14px', letterSpacing: '0.25px', fontWeight: '500' }],
+          },
+          transitionDuration: {
+            'state-change': '120ms',
+          },
+          transitionDelay: {
+            'state-change': '0ms',
+          },
+          transitionTimingFunction: {
+            'state-change': 'ease-out',
+          },
+        },
+      },
+    };
+  </script>
+
+  <style>
+    /* Pair local TH SarabunPSK / TH Sarabun New (separate 400 & 600-700 weights, scaled to harmonize with Times New Roman) */
+    @font-face {
+      font-family: "THSarabunPSKLocal";
+      src: local("THSarabunPSK"), local("TH SarabunPSK"), local("TH Sarabun PSK");
+      font-weight: 400;
+      font-style: normal;
+      unicode-range: U+0E00-0E7F;
+      size-adjust: 120%;
+    }
+    @font-face {
+      font-family: "THSarabunPSKLocal";
+      src: local("THSarabunPSK-Bold"), local("TH SarabunPSK Bold"), local("TH Sarabun PSK Bold");
+      font-weight: 600 700;
+      font-style: normal;
+      unicode-range: U+0E00-0E7F;
+      size-adjust: 120%;
+    }
+    @font-face {
+      font-family: "THSarabunNewLocal";
+      src: local("THSarabunNew"), local("TH Sarabun New");
+      font-weight: 400;
+      font-style: normal;
+      unicode-range: U+0E00-0E7F;
+      size-adjust: 120%;
+    }
+    @font-face {
+      font-family: "THSarabunNewLocal";
+      src: local("THSarabunNew-Bold"), local("TH Sarabun New Bold");
+      font-weight: 600 700;
+      font-style: normal;
+      unicode-range: U+0E00-0E7F;
+      size-adjust: 120%;
+    }
+    @font-face {
+      font-family: "SarabunFallback";
+      src: local("Sarabun"), local("Sarabun Regular");
+      font-weight: 400;
+      font-style: normal;
+      unicode-range: U+0E00-0E7F;
+      size-adjust: 102%;
+    }
+    @font-face {
+      font-family: "SarabunFallback";
+      src: local("Sarabun Bold"), local("Sarabun-Bold");
+      font-weight: 600 700;
+      font-style: normal;
+      unicode-range: U+0E00-0E7F;
+      size-adjust: 102%;
+    }
+
+    :root {
+      --font-resume: "Times New Roman", "Tinos", Georgia, "THSarabunPSKLocal", "THSarabunNewLocal", "SarabunFallback", "Sarabun", serif;
+    }
+
+    /* Disable Android Chrome / iOS Safari automatic Font Boosting so mobile & desktop match 100% */
+    html,
+    body,
+    #resume,
+    #resume * {
+      -webkit-text-size-adjust: 100%;
+      text-size-adjust: 100%;
+    }
+
+    .material-symbols-outlined {
+      display: inline-block;
+      width: 1em;
+      height: 1em;
+      line-height: 1 !important;
+      box-sizing: content-box;
+      overflow: hidden;
+      white-space: nowrap;
+      direction: ltr;
+      vertical-align: middle;
+    }
+
+    [hidden] {
+      display: none !important;
+    }
+
+    html,
+    body {
+      font-family: var(--font-resume);
+      background-color: #f1f5f9;
+      color: #000000;
+      overflow-x: hidden;
+    }
+
+    html[lang="th"] body {
+      word-break: normal;
+      overflow-wrap: break-word;
+    }
+
+    .profile-row {
+      display: grid;
+      grid-template-columns: 16px 104px 10px 1fr;
+      align-items: baseline;
+      column-gap: 6px;
+    }
+
+    .timeline-row {
+      display: grid;
+      grid-template-columns: 88px 1fr;
+      align-items: baseline;
+      column-gap: 12px;
+    }
+
+    /* Fixed Desktop A4 Sheet (794x1122px) proportionally scaled & centered on narrow mobile screens */
+    .sheet-stage {
+      position: relative;
+      margin: 0 auto;
+      width: 794px;
+      height: 1122px;
+      max-width: 100%;
+    }
+
+    .sheet {
+      position: absolute;
+      top: 0;
+      left: 0;
+      width: 794px;
+      min-width: 794px;
+      max-width: 794px;
+      min-height: 1122px;
+      box-shadow: 0 12px 32px rgba(11, 44, 111, 0.14);
+      border: 1px solid #cbd5e1;
+      border-radius: 4px;
+      box-sizing: border-box;
+      transform-origin: top left;
+    }
+
+    /* Unclipped 1-Page A4 Vector PDF Print Rules (Suppress Browser Date/Filename Headers & Footers) */
+    @page {
+      size: A4 portrait;
+      margin: 0mm;
+      @top-left { content: none; }
+      @top-center { content: none; }
+      @top-right { content: none; }
+      @bottom-left { content: none; }
+      @bottom-center { content: none; }
+      @bottom-right { content: none; }
+    }
+
+    @media print {
+      .no-print {
+        display: none !important;
+      }
+
+      html,
+      body {
+        width: 100% !important;
+        min-width: 0 !important;
+        height: auto !important;
+        background: #ffffff !important;
+        margin: 0 !important;
+        padding: 0 !important;
+        overflow: visible !important;
+      }
+
+      .sheet-wrapper,
+      .sheet-stage {
+        width: 100% !important;
+        min-width: 0 !important;
+        height: auto !important;
+        padding: 0 !important;
+        margin: 0 !important;
+        display: block !important;
+        overflow: visible !important;
+      }
+
+      .sheet {
+        position: static !important;
+        width: 100% !important;
+        min-width: 0 !important;
+        max-width: 210mm !important;
+        min-height: auto !important;
+        height: auto !important;
+        margin: 0 auto !important;
+        padding: 24px 26px !important;
+        box-sizing: border-box !important;
+        transform: none !important;
+        overflow: visible !important;
+        box-shadow: none !important;
+        border: none !important;
+        border-radius: 0 !important;
+        print-color-adjust: exact;
+        -webkit-print-color-adjust: exact;
+      }
+
+      .profile-row {
+        grid-template-columns: 16px 96px 8px minmax(0, 1fr);
+      }
+
+      .resume-section,
+      .resume-item,
+      .skill-pill,
+      header {
+        break-inside: avoid;
+        page-break-inside: avoid;
+      }
+
+      a {
+        color: inherit;
+        text-decoration: none;
+      }
+    }
+  </style>
+</head>
+<body class="bg-slate-100 text-light-on-surface antialiased">
+  <!-- Responsive Action Header Component (Hidden in PDF Print) -->
+  <nav
+    aria-label="Resume actions"
+    class="no-print sticky top-0 z-20 w-full bg-[#14274E] text-white px-4 sm:px-page-margin py-2.5 sm:py-gutter-md border-b border-[#A6894C]"
+  >
+    <div class="max-w-[794px] mx-auto flex items-center justify-between gap-2 sm:gap-gutter-md">
+      <div class="flex items-center gap-1.5 sm:gap-gutter-sm min-w-0">
+        <span
+          class="material-symbols-outlined text-[#FEDB96] text-[20px] shrink-0"
+          style="font-variation-settings: 'FILL' 1;"
+          aria-hidden="true"
+        >badge</span>
+        <span class="font-header-headline text-[13.5px] sm:text-title-lg text-white whitespace-nowrap">เรซูเม่ของผม</span>
+      </div>
+
+      <div class="flex items-center gap-1.5 sm:gap-gutter-sm shrink-0">
+        <button
+          id="btn-lang"
+          type="button"
+          aria-label="สลับภาษา TH / ENG"
+          title="สลับภาษา TH / ENG"
+          class="inline-flex items-center gap-1 px-2 sm:px-gutter-sm py-1 rounded-full bg-[#001236] border border-[#7D8FBC] text-white transition-colors duration-state-change ease-state-change hover:border-[#A6894C] cursor-pointer whitespace-nowrap"
+        >
+          <span class="material-symbols-outlined text-[14px] text-[#FEDB96]" aria-hidden="true">translate</span>
+          <span class="inline-flex items-center gap-1">
+            <span id="pill-th" class="font-header-label text-[11px] sm:text-label-sm px-1.5 rounded-full text-[#7D8FBC]">TH</span>
+            <span class="text-[#7D8FBC] text-[11px]" aria-hidden="true">/</span>
+            <span id="pill-eng" class="font-header-label text-[11px] sm:text-label-sm px-1.5 rounded-full bg-white text-[#001236] font-bold">ENG</span>
+          </span>
+        </button>
+
+        <button
+          id="btn-pdf"
+          type="button"
+          aria-label="ดาวน์โหลด PDF"
+          title="ดาวน์โหลด PDF"
+          class="inline-flex items-center gap-1 px-2.5 sm:px-gutter-md py-1 rounded-full bg-[#FEDB96] text-[#785F26] transition-colors duration-state-change ease-state-change hover:bg-white cursor-pointer whitespace-nowrap"
+        >
+          <span
+            class="material-symbols-outlined text-[14px]"
+            style="font-variation-settings: 'FILL' 1;"
+            aria-hidden="true"
+          >picture_as_pdf</span>
+          <span class="font-header-label text-[11px] sm:text-label-sm font-bold">PDF</span>
+          <span class="material-symbols-outlined text-[14px]" aria-hidden="true">download</span>
+        </button>
+      </div>
+    </div>
+  </nav>
+
+  <!-- Centered Fixed-A4 Resume Stage (scales proportionally on mobile) -->
+  <div class="sheet-wrapper py-4 sm:py-6 px-3 sm:px-4 flex justify-center">
+    <div id="sheet-stage" class="sheet-stage">
+      <main id="resume" class="sheet bg-light-surface-container-lowest p-page-margin"></main>
+    </div>
+  </div>
+
+  <script src="data.js"></script>
+  <script src="app.js"></script>
+</body>
+</html>

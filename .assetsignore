@@ -1,0 +1,10 @@
+worker.js
+README.md
+wrangler.jsonc
+wrangler.json
+wrangler.toml
+.wrangler
+.git
+.gitignore
+.assetsignore
+node_modules
