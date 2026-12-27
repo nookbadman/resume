@@ -10,7 +10,7 @@ const TH_META = {
   title: "เรซูเม่ — นายอนุรักษ์ ชาวพิจิตร",
   description:
     "IoT & Full-Stack Developer | IT Support · ปวส. สาขาเทคโนโลยีสารสนเทศ วิทยาลัยเทคโนโลยีพงษ์สวัสดิ์",
-  image: `${BASE_URL}/og-image-th.png?v=3`,
+  image: `${BASE_URL}/og-image-th.png?v=4`,
 };
 
 export default {
